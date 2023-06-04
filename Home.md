@@ -19,3 +19,5 @@ The Gradebook app is a desktop application for colleges & universities which all
 
 ### [Advertisement link](https://github.com/jp00213/Gradebook/files/11646586/Gradebook_App.pdf)
 
+### [All User Stories](https://github.com/jp00213/Gradebook/files/11647439/cs6920_g1_UserStories.pdf)
+For specific details of each iteration, see the related wiki page

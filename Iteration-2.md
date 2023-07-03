@@ -7,4 +7,11 @@ App will implement user stories for teacher use, as well as extending administra
 * Teacher related user stories are assigned to Chiaosy and Alyssa together
 * Remaining administrator user stories and database modifications are assigned to Jen
 
-## 
+## Executable for Iteration 2 - coming soon
+
+## Completed Items - coming soon
+All intended user stories described above were completed, though some functionality is not uniformly implemented yet. Aesthetics are postponed until Iteration 3. Corrections based on customer feedback were completed as well. The database was modified to add required features in this iteration. Each member worked through their stories, with collaboration as needed to troubleshoot both the database and form features. Testing was done as needed.
+
+
+## Test Report
+All logic-related items were tested using NUnit in Visual Studio. These tests included checking model creation and more validation components. The forms were tested visually (as in Iteration 1), primarily by running the application and interacting with menus, tabs, text boxes, and buttons. Functionality of the database was tested by using these forms as intended (also as in Iteration 1), and then checking the database both externally (through LocalDB options in Visual Studio) as well as through any available form displays (such as data grids with related search options). Additionally, a stored procedure and several math-related queries (using COUNT, for example) were tested in a parallel implementation of our database in SQL Server Management Studio.

@@ -9,8 +9,8 @@ App will implement user stories for teacher use, as well as extending administra
 
 ## Executable for Iteration 2 - coming soon
 
-## Completed Items - coming soon
-All intended user stories described above were completed, though some functionality is not uniformly implemented yet. Aesthetics are postponed until Iteration 3. Corrections based on customer feedback were completed as well. The database was modified to add required features in this iteration. Each member worked through their stories, with collaboration as needed to troubleshoot both the database and form features. Testing was done as needed.
+## Completed Items
+All intended user stories described above were completed, though some functionality is not uniformly implemented yet. Aesthetics are postponed until Iteration 3. Corrections based on customer feedback were completed as well. The database was modified to add required features in this iteration. Each member worked through their stories, with collaboration as needed to troubleshoot both the database and form features. Testing was done as needed. An error in displaying the designer for the TeacherDashboard exists. This error does not affect app function, and therefore a fix will be developed in Iteration 3.
 
 
 ## Test Report

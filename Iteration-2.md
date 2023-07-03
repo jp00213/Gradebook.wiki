@@ -7,7 +7,16 @@ App will implement user stories for teacher use, as well as extending administra
 * Teacher related user stories are assigned to Chiaosy and Alyssa together
 * Remaining administrator user stories and database modifications are assigned to Jen
 
-## Executable for Iteration 2 - coming soon
+## Executable for Iteration 2
+[Gradebook-Iteration2.zip](https://github.com/jp00213/Gradebook/files/11941072/Gradebook-Iteration2.zip)
+* To test Gradebook, please unzip files and run (double-click) on setup.exe
+* All files in zip folder are currently required for testing, but the setup.exe is sets everything up!
+
+Administrator login info: username is "username" and password is "password".
+
+Teacher login info: username is either "tjones1" or "tsmith1" and password is "password"
+
+Note: Courses pre-entered are for all 3 semesters in the year 2023. Students are named "Student Jones" and "Student Smith" and Teachers are named "Teacher Jones" and "Teacher Smith". StudentID of 2 is valid for testing registration. Various courses have assignments pre-entered, generally the furthest down on the lists.
 
 ## Completed Items
 All intended user stories described above were completed, though some functionality is not uniformly implemented yet. Aesthetics are postponed until Iteration 3. Corrections based on customer feedback were completed as well. The database was modified to add required features in this iteration. Each member worked through their stories, with collaboration as needed to troubleshoot both the database and form features. Testing was done as needed. An error in displaying the designer for the TeacherDashboard exists. This error does not affect app function, and therefore a fix will be developed in Iteration 3.

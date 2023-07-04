@@ -8,7 +8,8 @@ App will implement user stories for teacher use, as well as extending administra
 * Remaining administrator user stories and database modifications are assigned to Jen
 
 ## Executable for Iteration 2
-[Gradebook-Iteration2.zip](https://github.com/jp00213/Gradebook/files/11941072/Gradebook-Iteration2.zip)
+[Gradebook-Iteration2a.zip](https://github.com/jp00213/Gradebook/files/11943340/Gradebook-Iteration2a.zip)
+
 * To test Gradebook, please unzip files and run (double-click) on setup.exe
 * All files in zip folder are currently required for testing, but the setup.exe is sets everything up!
 

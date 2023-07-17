@@ -31,14 +31,24 @@ All expected user stories were completed. Corrections based on customer feedback
 
 Aesthetics were improved. Forms with similar uses were made more uniform (though more work could be done here), and font sizes were matched where practical for content and space available.
 
+Note: Accounts with matching information (SSN, for example) are possible, as there is not currently the ability to add user types (student/teacher/administrator) to the same Person record. In other words, one person could have three People records to be a student, a teacher, and an administrator. Further development will implement that functionality.
+
 ## Future Features
 
 [cs6920_g1_UserStoriesVersion1_FutureIteration.pdf](https://github.com/jp00213/Gradebook/files/12065237/cs6920_g1_UserStoriesVersion1_FutureIteration.pdf)
 
-In addition to the three features mentioned above, bug fixes and further uniformity of function will be applied, including a password change feature for teachers and administrators and the ability for a student to delete their own future registrations.
+Our next three major features are planned to be: 
+
+1. Teacher - Take and view attendance
+2. Teacher - View grade report (such as average or passing percentage) for each class
+3. Administration - Generate reports, like class enrollment reports by class type
+
+In addition to the three major features mentioned above, a bug fix mentioned below would also be developed. Further uniformity of function will be applied in the form of minor enhancements, including a password change feature for teachers/administrators.
 
 ## Known Bugs
 
-TeacherDashboard designer bug has not been fixed. Running the application works correctly, but opening the form file causes display errors. A future iteration will likely require a rebuild of some of the user controls to remove the error completely.
+* In TeacherDashboard designer, a non-critical bug has not been fixed. Running the application works correctly, but opening the form file causes display errors. A future iteration will likely require a rebuild of some of the user controls to remove the error completely.
 
-## Test Report - COMING SOON
+## Test Report
+
+As with previous iterations, all logic-related items were tested using NUnit in Visual Studio. These tests included checking model creation and validation components. The forms were tested visually (as in Iteration 1 and 2), primarily by running the application and interacting with menus, tabs, text boxes, and buttons. Functionality of the database was tested by using these forms as intended (also as in Iteration 1 and 2), and then checking the database both externally (through LocalDB options in Visual Studio and a parallel database in MS SQL Server) as well as through any available form displays (such as data grids with related search options). Additionally, stored procedures, functions, and several math-related queries (using COUNT, for example) were tested in a parallel implementation of our database in SQL Server Management Studio.

@@ -27,9 +27,9 @@ Note: Courses pre-entered are for all 3 semesters in the year 2023. Students are
 
 [COMPLETED_cs6920_g1_UserStoriesVersion1_Iteration3.pdf](https://github.com/jp00213/Gradebook/files/12065236/COMPLETED_cs6920_g1_UserStoriesVersion1_Iteration3.pdf)
 
-All expected user stories were completed. Corrections based on customer feedback were completed as well. Minor modifications to the database were made to add required features in this iteration.
+All expected user stories were completed. Students can now view and edit their own profile (with a few intentional limitations, like Active/Disabled account status), view their current and historic grades, register themselves, and view teacher contact information. Corrections based on customer feedback were completed as well. Minor modifications to the database were made to add required features in this iteration.
 
-Aesthetics were improved. Forms with similar uses were made more uniform (though more work could be done here), and font sizes were matched where practical for content and space available.
+In addition to planned user stories, overall aesthetics were improved. Forms with similar uses were made more uniform (though more work could be done here), and font sizes were matched where practical for content and space available.
 
 Note: Accounts with matching information (SSN, for example) are possible, as there is not currently the ability to add user types (student/teacher/administrator) to the same Person record. In other words, one person could have three People records to be a student, a teacher, and an administrator. Further development will implement that functionality.
 
@@ -37,7 +37,7 @@ Note: Accounts with matching information (SSN, for example) are possible, as the
 
 [cs6920_g1_UserStoriesVersion1_FutureIteration.pdf](https://github.com/jp00213/Gradebook/files/12065237/cs6920_g1_UserStoriesVersion1_FutureIteration.pdf)
 
-Our next three major features are planned to be: 
+Our next three major features are planned to be (as noted in pdf above): 
 
 1. Teacher - Take and view attendance
 2. Teacher - View grade report (such as average or passing percentage) for each class
@@ -47,7 +47,7 @@ In addition to the three major features mentioned above, a bug fix mentioned bel
 
 ## Known Bugs
 
-* In TeacherDashboard designer, a non-critical bug has not been fixed. Running the application works correctly, but opening the form file causes display errors. A future iteration will likely require a rebuild of some of the user controls to remove the error completely.
+* In TeacherDashboard designer, a non-critical bug has not yet been fixed. Running the application works correctly, but opening the form file causes display errors. A future iteration will likely require a rebuild of some of the user controls to remove the error completely.
 
 ## Test Report
 

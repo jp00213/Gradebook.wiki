@@ -11,7 +11,7 @@ App will implement user stories for student use. Student stories include viewing
 * All will work on bug fixes. Jen will also work on visual consistency with assistance from group as needed.
 
 ## Executable for Iteration 3 
-[Gradebook-Iteration3.zip](https://github.com/jp00213/Gradebook/files/12073953/Gradebook-Iteration3.zip)
+[Gradebook-Iteration3a.zip](https://github.com/jp00213/Gradebook/files/12074099/Gradebook-Iteration3a.zip)
 
 * To test Gradebook, please unzip files and run (double-click) on setup.exe
 * All files in zip folder are currently required for testing, but the setup.exe is sets everything up!

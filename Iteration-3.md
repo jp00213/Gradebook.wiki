@@ -24,7 +24,7 @@ Student login info: username is either "sjones1" or "ssmith1" and password is "p
 
 Note: Courses pre-entered are for all 3 semesters in the year 2023. Students are named "Student Jones" and "Student Smith" and Teachers are named "Teacher Jones" and "Teacher Smith". StudentID of 2 is valid for testing registration. Various courses have assignments pre-entered, generally the furthest down on the lists.
 
-## Completed Items - COMING SOON
+## Completed Items
 
 [COMPLETED_cs6920_g1_UserStoriesVersion1_Iteration3.pdf](https://github.com/jp00213/Gradebook/files/12065236/COMPLETED_cs6920_g1_UserStoriesVersion1_Iteration3.pdf)
 
